@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Member Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 id="pageTitle">Member Profile</h1>
+        <p>Professional Resume & Personal Biodata</p>
+    </header>
+
+    <main class="profile-page" id="profilePage">
+
+        <!-- =================================
+             PROFESSIONAL RESUME
+        ================================== -->
+
+        <section id="resumeSection" class="resume-design">
+
+            <div class="profile-top">
+
+                <img id="profilePhoto"
+                     src="images/member1.jpg"
+                     alt="Member Photo">
+
+                <div>
+                    <h2 id="memberName">Member Name</h2>
+                    <p id="memberDesignation">
+                        Professional Profile
+                    </p>
+                </div>
+
+            </div>
+
+            <h2>Professional Resume</h2>
+
+            <h3>Career Objective</h3>
+            <p id="objective"></p>
+
+            <h3>Educational Qualifications</h3>
+            <div id="education"></div>
+
+            <h3>Technical Skills</h3>
+            <div id="skills"></div>
+
+            <h3>Work Experience</h3>
+            <div id="experience"></div>
+
+            <h3>Certifications</h3>
+            <div id="certifications"></div>
+
+            <h3>Achievements</h3>
+            <div id="achievements"></div>
+
+        </section>
+
+
+        <!-- =================================
+             PERSONAL BIODATA
+        ================================== -->
+
+        <section id="biodataSection" class="biodata-design">
+
+            <div class="bio-heading">
+
+                <span>PERSONAL PROFILE</span>
+
+                <h2>BIODATA</h2>
+
+                <div class="bio-line"></div>
+
+            </div>
+
+
+            <div class="bio-profile">
+
+                <img id="bioPhoto"
+                     src="images/member1.jpg"
+                     alt="Profile Photo">
+
+                <div>
+                    <h2 id="bioName"></h2>
+                    <p>Personal Information</p>
+                </div>
+
+            </div>
+
+
+            <!-- PERSONAL INFORMATION -->
+
+            <div class="bio-section">
+
+                <h3>01 / Personal Information</h3>
+
+                <div class="bio-grid">
+
+                    <p>
+                        <strong>Date of Birth</strong>
+                        <span id="dob"></span>
+                    </p>
+
+                    <p>
+                        <strong>Gender</strong>
+                        <span id="gender"></span>
+                    </p>
+
+                    <p>
+                        <strong>Nationality</strong>
+                        <span id="nationality"></span>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="bio-section">
+
+                <h3>02 / Contact Information</h3>
+
+                <div class="bio-grid">
+
+                    <p>
+                        <strong>Mobile Number</strong>
+                        <span id="mobile"></span>
+                    </p>
+
+                    <p>
+                        <strong>Email Address</strong>
+                        <span id="email"></span>
+                    </p>
+
+                    <p>
+                        <strong>Address</strong>
+                        <span id="address"></span>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAMILY INFORMATION -->
+
+            <div class="bio-section">
+
+                <h3>03 / Family Information</h3>
+
+                <div class="bio-grid">
+
+                    <p>
+                        <strong>Father's Name</strong>
+                        <span id="father"></span>
+                    </p>
+
+                    <p>
+                        <strong>Mother's Name</strong>
+                        <span id="mother"></span>
+                    </p>
+                    <p>
+                        <strong>Sister</strong>
+                        <span id="sister"></span>
+                    </p>
+
+                    <p>
+                        <strong>Brother</strong>
+                        <span id="brother"></span>
+                    </p>
+                    
+
+                </div>
+
+            </div>
+
+
+            <!-- EDUCATION -->
+
+            <div class="bio-section">
+
+                <h3>04 / Educational Qualifications</h3>
+
+                <div id="bioEducation"></div>
+
+            </div>
+
+
+            <!-- SKILLS AND LANGUAGES -->
+
+            <div class="bio-section">
+
+                <h3>05 / Skills & Languages</h3>
+
+                <div class="bio-grid">
+
+                    <p>
+                        <strong>Skills</strong>
+                        <span id="bioSkills"></span>
+                    </p>
+
+                    <p>
+                        <strong>Languages</strong>
+                        <span id="languages"></span>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- HOBBIES -->
+
+            <div class="bio-section">
+
+                <h3>06 / Hobbies & Interests</h3>
+
+                <p id="hobbies"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             PRINT AND HOME BUTTONS
+        ================================== -->
+
+        <div class="profile-actions">
+
+            <button onclick="window.print()">
+                Print / Save PDF
+            </button>
+
+            <button onclick="history.back()">
+                Back to Home
+            </button>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

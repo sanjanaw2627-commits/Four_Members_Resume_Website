@@ -1,0 +1,635 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Website Background */
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f4f9;
+    color: #263445;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #142b49, #2874a6);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    color: #dce8f5;
+}
+
+/* Main Section */
+.members-section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.members-section h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    color: #183653;
+}
+
+.subtitle {
+    color: #667788;
+    margin-bottom: 35px;
+}
+
+/* Members Container */
+.members-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Member Card */
+.member-card {
+    background: white;
+    padding: 25px 18px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.member-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+}
+
+/* Member Photo */
+.member-card img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2874a6;
+    margin-bottom: 15px;
+}
+
+/* Member Name */
+.member-card h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #183653;
+}
+
+.member-card p {
+    color: #788797;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* Buttons */
+.member-card button {
+    width: 100%;
+    padding: 11px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 6px;
+    background: #2874a6;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.member-card button:hover {
+    background: #142b49;
+}
+
+/* Footer */
+footer {
+    background: #142b49;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .members-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .members-container {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
+
+/* Individual Profile Page */
+
+.profile-page {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.profile-top {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #2874a6;
+    margin-bottom: 25px;
+}
+
+.profile-top img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2874a6;
+}
+
+.profile-page h2 {
+    color: #183653;
+    margin-bottom: 18px;
+}
+
+.profile-page h3 {
+    color: #2874a6;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+}
+
+.profile-page p {
+    line-height: 1.8;
+    color: #465466;
+}
+
+.details p {
+    margin: 10px 0;
+}
+
+.signature {
+    margin-top: 30px;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.profile-actions button {
+    padding: 12px 20px;
+    background: #2874a6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media print {
+    header, .profile-actions {
+        display: none;
+    }
+
+    .profile-page {
+        box-shadow: none;
+        margin: 0;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 550px) {
+    .profile-top {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-actions {
+        flex-direction: column;
+    }
+}
+
+/* =================================
+   PROFESSIONAL RESUME DESIGN
+================================= */
+
+.resume-design {
+    background: #ffffff;
+    border-left: 7px solid #183653;
+    padding: 30px;
+    color: #263445;
+}
+
+.resume-design h2 {
+    color: #183653;
+    font-size: 28px;
+    border-bottom: 3px solid #2874a6;
+    padding-bottom: 12px;
+}
+
+.resume-design h3 {
+    color: #2874a6;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+.resume-design ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+
+/* =================================
+   PERSONAL BIODATA DESIGN
+================================= */
+
+.biodata-design {
+    background: #fffdf5;
+    border: 4px double #b58b43;
+    padding: 35px;
+    color: #44351e;
+}
+
+.biodata-design h2 {
+    color: #8a6429;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    border-bottom: 2px solid #b58b43;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.biodata-design h3 {
+    color: #8a6429;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    margin-top: 25px;
+    border-bottom: 1px solid #d8c49e;
+    padding-bottom: 8px;
+}
+
+.biodata-design .details p {
+    padding: 9px 12px;
+    border-bottom: 1px solid #eadfc9;
+    line-height: 1.7;
+}
+
+.biodata-design .details strong {
+    color: #76531e;
+}
+
+.biodata-design .signature {
+    margin-top: 40px;
+    text-align: right;
+}
+
+
+/* =================================
+   HIDE NON-SELECTED DESIGN
+================================= */
+
+#resumeSection[style*="display: none"],
+#biodataSection[style*="display: none"] {
+    display: none !important;
+}
+
+/* NEW MODERN BIODATA DESIGN */
+
+.biodata-design {
+    background: #f7f5ef;
+    padding: 35px;
+    border: 1px solid #ded8c9;
+    border-radius: 4px;
+    color: #283b4b;
+}
+
+.bio-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.bio-heading > span {
+    letter-spacing: 5px;
+    font-size: 11px;
+    color: #9b8052;
+    font-weight: bold;
+}
+
+.bio-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #203b50;
+    margin: 12px 0;
+}
+
+.bio-line {
+    width: 90px;
+    height: 3px;
+    background: #b99a65;
+    margin: auto;
+}
+
+.bio-profile {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #e9e7dd;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.bio-profile img {
+    width: 115px;
+    height: 135px;
+    object-fit: cover;
+    border: 4px solid white;
+}
+
+.bio-profile h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #203b50;
+    margin-bottom: 8px;
+}
+
+.bio-profile p {
+    color: #92774c;
+}
+
+.bio-section {
+    margin-bottom: 28px;
+}
+
+.bio-section h3 {
+    color: #a0804b;
+    font-size: 15px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #d5cbb6;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.bio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.bio-grid p {
+    background: white;
+    padding: 13px;
+    border-left: 3px solid #b99a65;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    overflow-wrap: anywhere;
+}
+
+.bio-grid strong {
+    color: #8d744d;
+    font-size: 12px;
+}
+
+.bio-grid span {
+    color: #263b4b;
+    font-size: 14px;
+}
+
+#bioEducation ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+#hobbies {
+    background: white;
+    padding: 15px;
+    border-left: 3px solid #b99a65;
+}
+
+@media (max-width: 550px) {
+    .biodata-design {
+        padding: 18px;
+    }
+
+    .bio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bio-profile {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* DISPLAY ONLY THE SELECTED PROFILE */
+
+#resumeSection,
+#biodataSection {
+    display: none;
+}
+
+#resumeSection[style*="display: block"],
+#biodataSection[style*="display: block"] {
+    display: block;
+}
+
+/* ===================================
+   NEW PURPLE BIODATA DESIGN
+=================================== */
+
+.biodata-design {
+    background: #f5f0ff;
+    color: #33234d;
+    padding: 35px;
+    border: 2px solid #d7c3f5;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(73, 42, 112, 0.10);
+}
+
+/* BIODATA TITLE */
+
+.bio-heading {
+    background: linear-gradient(135deg, #45246c, #8054a8);
+    color: white;
+    padding: 30px 15px;
+    margin: -35px -35px 30px;
+    border-radius: 12px 12px 0 0;
+    text-align: center;
+}
+
+.bio-heading > span {
+    color: #e4d5ff;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.bio-heading h2 {
+    color: white;
+    font-size: 36px;
+    font-family: Georgia, serif;
+    margin: 12px 0;
+}
+
+.bio-line {
+    width: 85px;
+    height: 3px;
+    background: #e6caff;
+    margin: auto;
+}
+
+/* PROFILE AREA */
+
+.bio-profile {
+    background: #e8dcfa;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #d3b9f0;
+}
+
+.bio-profile img {
+    width: 125px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 4px solid white;
+    box-shadow: 0 4px 12px rgba(60, 30, 90, 0.15);
+}
+
+.bio-profile h2 {
+    color: #45246c;
+    font-size: 25px;
+}
+
+.bio-profile p {
+    color: #7953a0;
+}
+
+/* SECTION HEADINGS */
+
+.bio-section {
+    margin-top: 30px;
+}
+
+.bio-section h3 {
+    color: #6c3b98;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border-left: 5px solid #8957b5;
+    border-bottom: 1px solid #d7c3f5;
+    padding: 10px 12px;
+    background: #eee5fb;
+    margin-bottom: 18px;
+}
+
+/* DETAILS */
+
+.bio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.bio-grid p {
+    background: white;
+    padding: 15px;
+    border-radius: 9px;
+    border: 1px solid #e4d7f5;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bio-grid strong {
+    color: #8050a5;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.bio-grid span {
+    color: #33234d;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* EDUCATION AND HOBBIES */
+
+#bioEducation ul {
+    padding-left: 25px;
+    line-height: 2.2;
+}
+
+#hobbies {
+    background: white;
+    padding: 18px;
+    border-radius: 9px;
+    border-left: 5px solid #8957b5;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 550px) {
+    .biodata-design {
+        padding: 20px;
+    }
+
+    .bio-heading {
+        margin: -20px -20px 25px;
+    }
+
+    .bio-grid {
+        grid-template-columns: 1fr;
+    }
+}
+#resumeSection {
+    display: block;
+}
+
+#biodataSection {
+    display: none;
+}
+[hidden] {
+    display: none !important;
+}
+[hidden] {
+    display: none !important;
+}
+[hidden] {
+    display: none !important;
+}
+#biodataSection {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#biodataSection[style*="display: block"] {
+    display: block !important;
+}
+
+#resumeSection[style*="display: none"] {
+    display: none !important;
+}
